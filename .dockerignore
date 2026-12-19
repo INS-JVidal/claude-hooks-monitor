@@ -1,0 +1,11 @@
+bin/
+hooks/hook-client
+*.exe
+*.log
+.git
+.gitignore
+.vscode/
+.idea/
+.claude/
+*.md
+documentation/
